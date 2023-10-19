@@ -11,6 +11,7 @@ Seega hakkasin mina (Ketrin) otsima erinevaid värvipimedate interneti kogukondi
 
 ![image](https://github.com/KetrinV/colorblind-people-app/assets/92842188/1fe6220d-b4d1-4d3f-9f80-5dabdc3784fa)
 
+Siis saime edasi mõelda, mida selle infoga teha ning kuidas seda lahendada.
 
 # Eesmärk
 
