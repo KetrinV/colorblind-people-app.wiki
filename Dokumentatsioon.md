@@ -4,6 +4,7 @@ Idee tekkis Ketrinil vaadates värvipimedate vidoeid, kus nad taas tänu prillid
 
 
 # Probleem
+![probleemi kirjeldus](https://github.com/KetrinV/colorblind-people-app/assets/92842188/4a9397e4-6c62-445e-8de5-a82a7d9c853c)
 
 # Eesmärk
 
