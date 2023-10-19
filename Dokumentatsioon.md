@@ -6,7 +6,7 @@ Idee tekkis Ketrinil vaadates värvipimedate vidoeid, kus nad taas tänu prillid
 # Probleem
 Probleemi leidmiseks me googeldasime erinevaid probleeme, mis võivad värvipimedusega kaasneda.
 Leidsime probleeme küll, aga need kõik tundusid kuidagi pinnapealsed.
-Seega hakkasin mina (Ketrin) otsima erinevaid värvipimedate interneti kogukondi, kus saaks küsida, mis tegelikult probleemiks on ning mida saaks paremaks muuta. Ma leidsin ühe huvitava värvipimedate Discord kogukonna ning otsustasin küsida sealt. Sain ühe huvitava inimese kontakti ning sain sellise vastuse:
+Seega hakkasin mina (Ketrin) otsima erinevaid värvipimedate interneti kogukondi, kus saaks küsida, mis tegelikult probleemiks on ning mida saaks paremaks muuta. Ma leidsin ühe huvitava värvipimedate Discord kogukonna ning otsustasin küsida sealt. Sain ühe värvipimeda inimese kontakti ning sain sellise vastuse:
 
 
 ![image](https://github.com/KetrinV/colorblind-people-app/assets/92842188/1fe6220d-b4d1-4d3f-9f80-5dabdc3784fa)
