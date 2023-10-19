@@ -5,6 +5,7 @@ Idee tekkis Ketrinil vaadates värvipimedate vidoeid, kus nad taas tänu prillid
 
 # Probleem
 
+# Eesmärk
 
 # Milleks seda projekti vaja on?
 
