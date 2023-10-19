@@ -18,7 +18,9 @@ Teha veebileht, kus saavad arendajad ja disainerid infot värvipimeduse kohta ni
 
 
 # Milleks seda projekti vaja on?
-
+- Teeb värvipimedate interneti kogemust lihtsamaks ning mugavamaks (parem kasutajakogemus)
+- Teadvustab arendajaid ning disainereid värvipimeduse osas
+- Õpetab arendajaid ja disainereid mõtlemav värvipimedate inimeste peale oma projektides ning disainides
 
 # Kuidas me lahenduseni jõudsime?
 
