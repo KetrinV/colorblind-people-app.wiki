@@ -14,7 +14,7 @@ Seega hakkasin mina (Ketrin) otsima erinevaid värvipimedate interneti kogukondi
 Siis saime edasi mõelda, mida selle infoga teha ning kuidas seda lahendada.
 
 # Eesmärk
-- Teha veebileht, kus saavad arendajad ja disainerid infot värvipimeduse kohta ning soovitusi oma disaini, mängu või siis veebilehe paremini värvipimedatele arusaadavamaks ja kättesaadavamaks muutmiseks.
+Teha veebileht, kus saavad arendajad ja disainerid infot värvipimeduse kohta ning soovitusi oma disaini, mängu või siis veebilehe paremini värvipimedatele arusaadavamaks ja kättesaadavamaks muutmiseks.
 
 
 # Milleks seda projekti vaja on?
