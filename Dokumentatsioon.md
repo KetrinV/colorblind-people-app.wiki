@@ -4,7 +4,11 @@ Idee tekkis Ketrinil vaadates värvipimedate vidoeid, kus nad taas tänu prillid
 
 
 # Probleem
-![probleemi kirjeldus](https://github.com/KetrinV/colorblind-people-app/assets/92842188/4a9397e4-6c62-445e-8de5-a82a7d9c853c)
+Probleemi leidmiseks me googeldasime erinevaid probleeme, mis võivad värvipimedusega kaasneda.
+Leidsime probleeme küll, aga need kõik tundusid kuidagi pinnapealsed.
+Seega hakkasin mina (Ketrin) otsima erinevaid värvipimedate interneti kogukondi, kus saaks küsida, mis tegelikult probleemiks on ning mida saaks paremaks muuta. Ma leidsin ühe huvitava värvipimedate Discord kogukonna ning otsustasin küsida sealt. Sain ühe huvitava inimese kontakti ning sain sellise vastuse:
+![image](https://github.com/KetrinV/colorblind-people-app/assets/92842188/1fe6220d-b4d1-4d3f-9f80-5dabdc3784fa)
+
 
 # Eesmärk
 
