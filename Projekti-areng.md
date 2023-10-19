@@ -11,6 +11,6 @@ Siin on näha iga muudatuse dokumentatsioon ehk siis kes mida, millal tegi.
 # 19.oktoober 2023
 - Wiki ja readme loomine (Wiki tegi Ketrin ning readme tegi Aavik)
 - Dokumenteerimine (Panin kirja projekti idee, probleemi kirjelduse) - Ketrin
-- Tegin Figma ning lineari (seadsin valmis mõlemad tööks) - Ketrin
+- Tegin Figma ning Lineari (seadsin valmis mõlemad tööks) - Ketrin
 
 
