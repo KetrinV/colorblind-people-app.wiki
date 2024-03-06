@@ -11,4 +11,7 @@ Siin on näha iga muudatuse dokumentatsioon ehk siis kes mida, millal tegi.
 - Dokumenteerimine (Panin kirja projekti idee, probleemi kirjelduse) - Ketrin
 - Tegin Figma ning Lineari (seadsin valmis mõlemad tööks) - Ketrin
 
+# 6.märts 2024
+- Taiga loomine
+
 
