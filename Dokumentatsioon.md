@@ -29,3 +29,5 @@ Teha veebileht, kus saavad arendajad ja disainerid infot värvipimeduse kohta ni
 - Administraator
 - Veebidisainerid
 - Tarkvaraarendajad
+
+# Disain:
