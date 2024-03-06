@@ -24,8 +24,10 @@ Teha veebileht, kus saavad arendajad ja disainerid infot värvipimeduse kohta ni
 
 # Kuidas me lahenduseni jõudsime?
 
+# Peamine sihtrühm:
+Meie peamiseks sihtrühmaks on arendajad ja disainerid, kes soovivad muuta oma veebilehti ning arendusi värvipimedatele arusaadavamaks ning lihtsamini kasutatavaks.
 
-# Kasutajad:
+# Back-end kasutajad:
 - Administraator
 - Veebidisainerid
 - Tarkvaraarendajad
