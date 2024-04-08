@@ -30,7 +30,7 @@ We reached the final solution on the project day through negotiations, and there
 Our main target group is developers and designers who want to make their web pages and developments more understandable and easier to use for colorblind people.
 
 
-# Disain / wireframe:
+# Design / wireframe:
 Link: https://www.figma.com/file/mygo5NgExPrAO8x3cs3xEG/ColorMaze?type=design&node-id=0-1&mode=design&t=iYMqWRs9U1Riwob4-0
 
 ![image](https://github.com/KetrinV/colorblind-people-app/assets/92842188/7e3ea9d1-50a4-4f04-a8ac-45bab59cb35c)
