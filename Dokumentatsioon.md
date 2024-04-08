@@ -29,3 +29,6 @@ Meie peamiseks sihtrühmaks on arendajad ja disainerid, kes soovivad muuta oma v
 
 
 # Disain / wireframe:
+Link: https://www.figma.com/file/mygo5NgExPrAO8x3cs3xEG/ColorMaze?type=design&node-id=0-1&mode=design&t=iYMqWRs9U1Riwob4-0
+
+![image](https://github.com/KetrinV/colorblind-people-app/assets/92842188/7e3ea9d1-50a4-4f04-a8ac-45bab59cb35c)
