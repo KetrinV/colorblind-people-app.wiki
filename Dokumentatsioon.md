@@ -1,4 +1,4 @@
-[![en](https://img.shields.io/badge/lang-en-ab4b52.svg)](https://github.com/KetrinV/colorblind-people-app/wiki/Documentation.en.md)
+[![en](https://img.shields.io/badge/lang-en-ab4b52.svg)](https://github.com/KetrinV/colorblind-people-app/wiki/Documentation.en)
 
 # Kust tuli selline idee?
 
