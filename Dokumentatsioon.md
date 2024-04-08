@@ -28,4 +28,4 @@ Teha veebileht, kus saavad arendajad ja disainerid infot värvipimeduse kohta ni
 Meie peamiseks sihtrühmaks on arendajad ja disainerid, kes soovivad muuta oma veebilehti ning arendusi värvipimedatele arusaadavamaks ning lihtsamini kasutatavaks.
 
 
-# Disain:
+# Disain / wireframe:
