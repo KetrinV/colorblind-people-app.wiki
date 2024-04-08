@@ -1,4 +1,4 @@
-[![et](https://img.shields.io/badge/lang-et-blue.svg)](https://github.com/KetrinV/colorblind-people-app/wiki/Dokumentatsioon.md)
+[![et](https://img.shields.io/badge/lang-et-blue.svg)](https://github.com/KetrinV/colorblind-people-app/wiki/Dokumentatsioon)
 gdsfgfgfgfd
 gdfgfdg
 
