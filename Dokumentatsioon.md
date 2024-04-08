@@ -25,6 +25,7 @@ Teha veebileht, kus saavad arendajad ja disainerid infot värvipimeduse kohta ni
 - Õpetab arendajaid ja disainereid mõtlemav värvipimedate inimeste peale oma projektides ning disainides
 
 # Kuidas me lahenduseni jõudsime?
+Lõpliku lahenduseni jõudsime projektipäeval läbirääkimiste teel ning mõtlemis oli tõesti palju.
 
 # Peamine sihtrühm:
 Meie peamiseks sihtrühmaks on arendajad ja disainerid, kes soovivad muuta oma veebilehti ning arendusi värvipimedatele arusaadavamaks ning lihtsamini kasutatavaks.
