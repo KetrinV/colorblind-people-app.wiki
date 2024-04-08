@@ -24,6 +24,7 @@ Make a website where developers and designers can get information about color bl
 - Teaches developers and designers to think about color-blind people in their projects and designs
 
 # How did we arrive at the solution?
+We reached the final solution on the project day through negotiations, and there was really a lot of thinking.
 
 # Main target audience:
 Our main target group is developers and designers who want to make their web pages and developments more understandable and easier to use for colorblind people.
