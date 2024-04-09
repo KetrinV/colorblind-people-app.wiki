@@ -32,4 +32,4 @@ Anni tegeles (HTML’i) /vue kirjutamisega ning disainerist testijaga kontakteer
 Ketrin kirjutas dokumentatsiooni ning Taigasse (issuesid). 
 
 ## 09.04.2024
-Ketrin kirjutas dokumentatsiooni, panin kirja projekti ajakava ning lõin Githubi mitmekeelse (wiki). 
+Ketrin kirjutas dokumentatsiooni, panin kirja projekti ajakava ning lõi Githubi mitmekeelse (wiki). 
