@@ -4,26 +4,19 @@ Siin on näha iga muudatuse dokumentatsioon ehk siis kes mida, millal tegi.
 
 ***
 ## 11.10.2023 
-
 Analüüs sellest, kuidas värvipimedus üldse töötab. 
-
 Kui palju infot on infot veebiarendajate jaoks värvipimeduse kohta veebis? 
-
 Kuidas kohandada värvipimeda inimese jaoks veebikogemust mugavamaks? 
 
 ## 19.10.2023 
 (Wiki) ja (readme) loomine, (Wiki) tegi Ketrin ning (readme) tegi Anni. 
-
 Dokumenteerimine (Panin kirja projekti idee, probleemi kirjelduse) - Ketrin 
-
 Tegin Figma ning Lineari (seadsin valmis mõlemad tööks) - Ketrin 
 
 ## 06.03.2024 
-
 Taiga loomine 
 
 ## 13.03.2024 
-
 Disaini arendamine, info otsimine ja analüüsimine. Arutasime, et peaks (hero banneri) muutma modernsemaks.  Algne versioon kujutas endast rohkem Wordi faili. 
 
 ## 04.04.2024 
