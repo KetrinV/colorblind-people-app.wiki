@@ -16,7 +16,7 @@ Dokumenteerimine (Panin kirja projekti idee, probleemi kirjelduse) - Ketrin
 
 Tegin Figma ning Lineari (seadsin valmis mõlemad tööks) - Ketrin 
 
-## 6.03.2024 
+## 06.03.2024 
 
 Taiga loomine 
 
