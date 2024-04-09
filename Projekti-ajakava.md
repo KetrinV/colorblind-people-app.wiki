@@ -1,4 +1,5 @@
-[![en](https://img.shields.io/badge/lang-en-ab4b52.svg)](https://github.com/KetrinV/colorblind-people-app/wiki/Documentation)
+[![en](https://img.shields.io/badge/lang-en-ab4b52.svg)](https://github.com/KetrinV/colorblind-people-app/wiki/Project-schedule)
+
 Siin on näha iga muudatuse dokumentatsioon ehk siis kes mida, millal tegi.
 
 ***
