@@ -30,3 +30,6 @@ Aavik tegeles paberimajandusega ehk alustas kirjaliku osa tegemisega, analüüsi
 ## 08.04.2024 
 Anni tegeles (HTML’i) /vue kirjutamisega ning disainerist testijaga kontakteerumisega. 
 Ketrin kirjutas dokumentatsiooni ning Taigasse (issuesid). 
+
+## 09.04.2024
+Ketrin kirjutas dokumentatsiooni, panin kirja projekti ajakava ning lõin Githubi mitmekeelse (wiki). 
