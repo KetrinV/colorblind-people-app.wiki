@@ -27,3 +27,12 @@ Ketrin wrote the documentation and Taiga (issues).
 
 ## 09.04.2024
 Ketrin wrote the documentation, wrote the project schedule and created a multilingual (wiki) on Github.
+
+## 10.04.2024
+Ketrin wrote documentation.
+
+## 11.04.2024
+Ketrin tried to set up her code and get it working on her computer + did the documentation.
+
+## 03.05.2024
+We have reached the midpoint of the project. At the moment, we have half the work done, but it is far from the end, we want to add more functionality to the project.
