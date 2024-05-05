@@ -28,3 +28,6 @@ Ketrin kirjutas dokumentatsiooni ning Taigasse (issuesid).
 
 ## 09.04.2024
 Ketrin kirjutas dokumentatsiooni, panin kirja projekti ajakava ning lõi Githubi mitmekeelse (wiki). 
+
+## 03.05.2024
+Oleme jõudnud projekti keskpunkti. Hetkeseisuga on meil pool tööd tehtud, kuid see pole kaugeltki lõpp, meil on soov projektile veel funktsionaalsust lisada.
