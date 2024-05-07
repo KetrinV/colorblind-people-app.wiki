@@ -37,3 +37,10 @@ Ketrin proovis oma koodi ülesseada ning oma arvutis tööle saada + tegi dokume
 
 ## 03.05.2024
 Oleme jõudnud projekti keskpunkti. Hetkeseisuga on meil pool tööd tehtud, kuid see pole kaugeltki lõpp, meil on soov projektile veel funktsionaalsust lisada.
+
+## 06.05.2024
+Anni commited code to GitHub and merged branches ja Ketrin uurib kuidas mobiilvaates funktsionaalset hamburger menüüd meie projekti lisada.
+
+## 07.05.2024
+Anni is merging git branches onto branch about-us ja Ketrin uurib kuidas JSi lisada projekti
+ 
